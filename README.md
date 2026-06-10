@@ -15,7 +15,7 @@
 name       : Ravi
 location   : Hyderabad, India 🇮🇳
 role       : DevOps & Cloud Engineer | Django Developer
-education  : B.Tech - Information Technology
+education  : MscIT - Information Technology
 currently  : Learning Go (Golang) with DevOps focus
 available  : Open to Freelance DevOps & Django Projects
 ```
